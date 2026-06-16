@@ -412,7 +412,7 @@ section { padding: 72px 0; }
 }
 .news-card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(0,0,0,0.14); }
 .news-card-image {
-  height: 180px;
+  height: 260px;
   background: linear-gradient(135deg, var(--navy) 0%, #1a3a6e 100%);
   display: flex;
   align-items: center;
@@ -967,7 +967,7 @@ textarea { resize: vertical; min-height: 120px; }
   .map-placeholder { height: 180px; font-size: 1.4rem; }
 
   /* News card image height */
-  .news-card-image { height: 160px; }
+  .news-card-image { height: 220px; }
 
   /* Breadcrumb */
   .breadcrumb { flex-wrap: wrap; }
