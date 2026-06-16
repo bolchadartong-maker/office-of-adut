@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="الموقع الرسمي لمكتب المبعوث الرئاسي الأول — جمهورية جنوب السودان" />
+  <title>مكتب المبعوث الرئاسي الأول</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="assets/seal.png" />
+  <style>
+    /* RTL overrides */
+    body { direction: rtl; }
+    .hero::before {
+      background: linear-gradient(to left, rgba(0,26,69,0.88) 0%, rgba(0,26,69,0.70) 55%, rgba(0,26,69,0.35) 100%);
+    }
+    .hero-eyebrow::after { margin-right: 12px; margin-left: 0; }
+    .section-divider { margin-right: 0; }
+    .about-grid { direction: rtl; }
+    .blockquote, blockquote { border-right: 3px solid var(--gold); border-left: none; padding-right: 20px; padding-left: 0; }
+    .lang-notice { direction: rtl; }
+    @media (max-width: 768px) {
+      .hero::before { background: linear-gradient(to bottom, rgba(0,26,69,0.35) 0%, rgba(0,26,69,0.72) 60%, rgba(0,26,69,0.88) 100%); }
+      .hero-actions .btn-primary { background: rgba(191,155,48,0.55); color: var(--white); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <span class="top-bar-left">الموقع الرسمي للحكومة — جمهورية جنوب السودان</span>
+      <div class="top-bar-right">
+        <div class="social-links">
+          <a href="https://www.facebook.com/presenvyss" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://x.com/Kiir_Adut" class="social-icon" aria-label="Twitter / X" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+        <div class="top-bar-sep"></div>
+        <div class="lang-switcher">
+          <a href="index.html" class="lang-btn">EN</a>
+          <a href="ar.html" class="lang-btn active">AR</a>
+        </div>
+        <a href="sitemap.html" class="quick-links-btn">روابط</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="ar.html" class="site-logo">
+          <div class="logo-seal"><img src="assets/seal.png" alt="شعار جمهورية جنوب السودان" /></div>
+          <div class="logo-text">
+            <span class="office-name">مكتب المبعوث الرئاسي الأول</span>
+            <span class="office-sub">جمهورية جنوب السودان</span>
+          </div>
+        </a>
+        <button class="nav-toggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+        <nav class="site-nav" aria-label="القائمة الرئيسية">
+          <ul>
+            <li><a href="ar.html">الرئيسية</a></li>
+            <li><a href="ar-news.html">الأخبار</a></li>
+            <li><a href="programs.html">البرامج</a></li>
+            <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-slides">
+      <div class="hero-slide active">
+        <img src="assets/adut.jpg" alt="" aria-hidden="true" style="object-position: center top;" />
+      </div>
+      <div class="hero-slide">
+        <img src="assets/ask3.jpg" alt="" aria-hidden="true" style="object-position: center top;" />
+      </div>
+      <div class="hero-slide">
+        <img src="assets/ask4.jpg" alt="" aria-hidden="true" style="object-position: center top;" />
+      </div>
+    </div>
+    <div class="container" style="position:relative;z-index:2;width:100%;">
+      <div class="hero-inner">
+        <div class="hero-eyebrow">المبعوث الرئاسي الأول</div>
+        <h1>تعزيز <em>الدبلوماسية</em>،<br>وتقوية الشراكات</h1>
+        <p>يقود مكتب المبعوث الرئاسي الأول المشاركة الدبلوماسية رفيعة المستوى نيابةً عن رئيس الجمهورية، ويعمل على تعزيز التعاون الدولي والسلام والتنمية المستدامة في جميع أنحاء العالم.</p>
+        <div class="hero-actions">
+          <a href="programs.html" class="btn btn-primary">برامجنا ومبادراتنا</a>
+          <a href="ar-news.html" class="btn btn-outline">آخر الأخبار</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest News -->
+  <section class="news-section">
+    <div class="container">
+      <p class="section-label">أحدث الأخبار والبيانات</p>
+      <h2 class="section-title">آخر المستجدات والبيانات</h2>
+      <div class="section-divider"></div>
+      <div class="news-grid">
+
+        <article class="news-card">
+          <div class="news-card-image" style="padding:0;overflow:hidden;">
+            <img src="assets/eth1.jpg" alt="زيارة الوفد الإثيوبي لجوبا" style="width:100%;height:100%;object-fit:contain;background:#f5f5f0;display:block;" />
+          </div>
+          <div class="news-card-body">
+            <span class="news-tag">مهمة دبلوماسية</span>
+            <h3>الرئيس التنفيذي للمؤسسة الفيدرالية الإثيوبية للإسكان يزور جوبا لاستكشاف فرص التنمية العمرانية</h3>
+            <p>التقى الدكتور رشاد كمال بالمبعوثة الرئاسية السيدة أدوت كير لبحث مبادرات الإسكان الميسور والبنية التحتية والتعاون الثنائي بين جنوب السودان وإثيوبيا.</p>
+            <div class="news-meta">
+              <span>12 يونيو 2026</span>
+              <a href="ar-ethiopia-visit.html" class="news-card-link">اقرأ المزيد ←</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image" style="padding:0;overflow:hidden;">
+            <img src="assets/fm1.jpg" alt="المبعوثة تلتقي وزير الخارجية" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;" />
+          </div>
+          <div class="news-card-body">
+            <span class="news-tag">بيان رسمي</span>
+            <h3>المبعوثة الرئاسية ووزير الخارجية يبحثان التحديات التي تواجه البعثات الدبلوماسية لجنوب السودان</h3>
+            <p>التقت السيدة أدوت كير بالدكتور السفير جيمس بيتيا مورغان لمراجعة أوضاع السفارات في الخارج ومعالجة التحديات الإدارية والعقارية ورفاهية الموظفين.</p>
+            <div class="news-meta">
+              <span>11 يونيو 2026</span>
+              <a href="ar-foreign-minister.html" class="news-card-link">اقرأ المزيد ←</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image" style="padding:0;overflow:hidden;">
+            <img src="assets/imf1.jpg" alt="اجتماع مع ممثل صندوق النقد الدولي" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;" />
+          </div>
+          <div class="news-card-body">
+            <span class="news-tag">بيان صحفي</span>
+            <h3>المبعوثة الرئاسية تلتقي الممثل المقيم لصندوق النقد الدولي لبحث الإصلاحات الاقتصادية</h3>
+            <p>أجرت السيدة أدوت كير محادثات مع السيد أرسين كاهو حول استقرار الاقتصاد والإدارة المالية والتزامات جنوب السودان المالية تجاه شركاء التنمية.</p>
+            <div class="news-meta">
+              <span>11 يونيو 2026</span>
+              <a href="ar-imf-meeting.html" class="news-card-link">اقرأ المزيد ←</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div style="text-align:center;margin-top:40px;">
+        <a href="ar-news.html" class="btn btn-navy">عرض جميع الأخبار والبيانات</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <img src="assets/image.png" alt="المبعوثة الرئاسية الأولى" style="width:100%;border-radius:var(--radius);display:block;object-fit:cover;aspect-ratio:4/5;" />
+          <div class="about-image-caption">المبعوثة الرئاسية الأولى في مهمة رسمية</div>
+          <div class="about-badge">
+            المبعوث<br>الرئاسي<br>الأول
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-label">عن المكتب</p>
+          <h2 class="section-title">ولاية مبنية على الخدمة والدبلوماسية</h2>
+          <div class="section-divider"></div>
+          <p>أُسِّس مكتب المبعوث الرئاسي الأول ليكون الذراع الدبلوماسية الرئيسية لرئيس الجمهورية في الشؤون الدولية الحيوية. تشمل ولايتنا منع النزاعات، والدبلوماسية الاقتصادية، والشؤون الإنسانية، وتعزيز التحالفات الاستراتيجية.</p>
+          <blockquote>
+            «مهمتنا لا تقتصر على تمثيل بلادنا في الخارج، بل تمتد إلى بناء جسور التفاهم والتعاون التي يقوم عليها السلام الدائم.»
+          </blockquote>
+          <p>يعمل المكتب بالتنسيق الوثيق مع وزارة الخارجية في مختلف المسارح الدبلوماسية، ويشارك رؤساء الدول والمنظمات الدولية والمنتديات متعددة الأطراف لتعزيز أهداف السياسة الخارجية للبلاد.</p>
+          <a href="programs.html" class="btn btn-navy" style="margin-top:24px;display:inline-flex;">تعرّف على عملنا</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Connect CTA -->
+  <section style="background:var(--navy);padding:36px 0;text-align:center;">
+    <div class="container">
+      <p style="font-size:0.72rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold-light);margin-bottom:6px;font-weight:700;">تواصل معنا</p>
+      <h2 style="font-family:var(--font-serif);font-size:clamp(1.2rem,2.5vw,1.6rem);color:var(--white);font-weight:normal;margin-bottom:10px;">تواصل مع مكتبنا</h2>
+      <p style="color:rgba(255,255,255,0.7);max-width:520px;margin:0 auto 20px;line-height:1.65;font-size:0.9rem;">للاستفسارات الرسمية وطلبات وسائل الإعلام أو الحصول على معلومات حول برامجنا، تواصل مع مكتب المبعوث الرئاسي الأول.</p>
+      <a href="contact.html" class="btn btn-primary">تواصل مع المكتب</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="site-logo">
+            <div class="logo-seal" style="width:44px;height:44px;"><img src="assets/seal.png" alt="شعار جمهورية جنوب السودان" /></div>
+            <div class="logo-text">
+              <span class="office-name">مكتب المبعوث<br>الرئاسي الأول</span>
+            </div>
+          </div>
+          <p class="footer-desc">المكتب الدبلوماسي الرسمي العامل تحت سلطة رئيس الجمهورية، يسعى إلى تعزيز المصالح الوطنية من خلال المشاركة والتعاون الدولي.</p>
+        </div>
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="ar.html">الرئيسية</a></li>
+            <li><a href="ar-news.html">الأخبار والبيانات</a></li>
+            <li><a href="programs.html">البرامج</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>تواصل</h4>
+          <ul>
+            <li><a href="contact.html">نموذج التواصل</a></li>
+            <li><a href="https://www.facebook.com/presenvyss" target="_blank" rel="noopener">فيسبوك</a></li>
+            <li><a href="https://x.com/Kiir_Adut" target="_blank" rel="noopener">X / تويتر</a></li>
+            <li><a href="index.html" lang="en">English</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 مكتب المبعوث الرئاسي الأول. جميع الحقوق محفوظة.</p>
+        <div class="footer-legal">
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">شروط الاستخدام</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

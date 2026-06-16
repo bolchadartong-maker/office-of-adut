@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الأخبار والبيانات الصحفية — مكتب المبعوث الرئاسي الأول</title>
+  <link rel="icon" type="image/png" href="assets/seal.png" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --navy:#002868; --navy-dark:#001a45; --gold:#BF9B30; --gold-light:#d4af37; --white:#fff; --off-white:#f5f5f0; --gray-100:#f0f0ec; --gray-300:#c8c8c0; --gray-500:#6b6b60; --gray-700:#3a3a35; }
+    body { font-family: 'Segoe UI', Tahoma, Arial, sans-serif; color: #1a1a18; background: var(--white); direction: rtl; line-height: 1.7; }
+    a { color: var(--navy); text-decoration: none; } a:hover { color: var(--gold); }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    .top-bar { background: var(--navy-dark); padding: 6px 0; font-size: 0.75rem; }
+    .top-bar .container { display: flex; justify-content: space-between; align-items: center; }
+    .top-bar a { color: rgba(255,255,255,0.65); } .top-bar a:hover { color: var(--gold-light); }
+    .site-header { background: var(--navy); padding: 16px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .site-logo { display: flex; align-items: center; gap: 14px; }
+    .logo-seal { width: 52px; height: 52px; flex-shrink: 0; }
+    .logo-seal img { width: 100%; height: 100%; object-fit: contain; }
+    .office-name { font-size: 1rem; font-weight: bold; color: var(--white); display: block; }
+    .office-sub { font-size: 0.7rem; color: var(--gold-light); display: block; }
+    .site-nav ul { display: flex; list-style: none; gap: 4px; }
+    .site-nav a { color: var(--white); font-size: 0.875rem; font-weight: 600; padding: 8px 14px; border-radius: 4px; display: block; }
+    .site-nav a:hover { background: rgba(255,255,255,0.12); color: var(--gold-light); }
+    .nav-cta { background: var(--gold) !important; color: var(--navy-dark) !important; border-radius: 4px; }
+    .page-banner { background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%); color: var(--white); padding: 48px 0 36px; }
+    .breadcrumb { font-size: 0.78rem; color: rgba(255,255,255,0.55); margin-bottom: 12px; display: flex; gap: 8px; }
+    .breadcrumb a { color: rgba(255,255,255,0.55); } .breadcrumb a:hover { color: var(--gold-light); }
+    .page-banner h1 { font-family: Georgia, serif; font-size: clamp(1.6rem,3vw,2.4rem); font-weight: normal; margin-bottom: 10px; }
+    .page-banner p { font-size: 0.95rem; color: rgba(255,255,255,0.75); }
+    .news-tag { display: inline-block; background: var(--navy); color: var(--gold-light); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 2px; margin-bottom: 10px; text-transform: uppercase; }
+    .news-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; padding: 48px 0; }
+    .news-card { background: var(--white); border-radius: 4px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.10); display: flex; flex-direction: column; transition: transform 0.25s, box-shadow 0.25s; }
+    .news-card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(0,0,0,0.14); }
+    .news-card-image { height: 180px; overflow: hidden; background: var(--navy); }
+    .news-card-image img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+    .news-card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+    .news-card h3 { font-family: Georgia, serif; font-size: 1rem; color: var(--navy); margin-bottom: 8px; line-height: 1.45; }
+    .news-card p { font-size: 0.875rem; color: var(--gray-500); line-height: 1.65; margin-bottom: 14px; flex: 1; }
+    .news-meta { font-size: 0.78rem; color: var(--gray-300); display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--gray-100); padding-top: 12px; margin-top: auto; }
+    .news-card-link { font-size: 0.85rem; font-weight: 600; color: var(--navy); }
+    .news-card-link:hover { color: var(--gold); }
+    .site-footer { background: var(--navy-dark); color: rgba(255,255,255,0.7); padding: 40px 0 0; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; padding-bottom: 36px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .footer-col h4 { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; color: var(--gold-light); margin-bottom: 14px; letter-spacing: 0.1em; }
+    .footer-col ul { list-style: none; } .footer-col ul li { margin-bottom: 8px; }
+    .footer-col ul li a { font-size: 0.85rem; color: rgba(255,255,255,0.6); } .footer-col ul li a:hover { color: var(--gold-light); }
+    .footer-bottom { padding: 16px 0; display: flex; justify-content: space-between; font-size: 0.78rem; color: rgba(255,255,255,0.4); flex-wrap: wrap; gap: 10px; }
+    .footer-desc { font-size: 0.85rem; color: rgba(255,255,255,0.5); line-height: 1.7; margin-top: 10px; }
+    .footer-logo { display: flex; gap: 12px; align-items: center; margin-bottom: 10px; }
+    @media (max-width: 768px) { .container { padding: 0 14px; } .news-grid { grid-template-columns: 1fr; } .footer-grid { grid-template-columns: 1fr 1fr; } .footer-grid > div:first-child { grid-column: 1 / -1; } .site-nav { display: none; } }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <span style="color:rgba(255,255,255,0.55);">الموقع الرسمي للحكومة — جمهورية جنوب السودان</span>
+      <span><a href="accessibility.html">إمكانية الوصول</a> &nbsp;|&nbsp; <a href="index.html" lang="en">English</a> &nbsp;|&nbsp; <a href="sitemap.html">خريطة الموقع</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="ar.html" class="site-logo">
+          <div class="logo-seal"><img src="assets/seal.png" alt="شعار جمهورية جنوب السودان" /></div>
+          <div>
+            <span class="office-name">مكتب المبعوث الرئاسي الأول</span>
+            <span class="office-sub">جمهورية جنوب السودان</span>
+          </div>
+        </a>
+        <nav class="site-nav">
+          <ul>
+            <li><a href="ar.html">الرئيسية</a></li>
+            <li><a href="ar-news.html">الأخبار</a></li>
+            <li><a href="programs.html">البرامج</a></li>
+            <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="ar.html">الرئيسية</a><span>/</span><span>الأخبار والبيانات الصحفية</span></div>
+      <h1>الأخبار والبيانات الصحفية</h1>
+      <p>البيانات الرسمية والإعلانات الصحفية والتحديثات الصادرة عن مكتب المبعوث الرئاسي الأول.</p>
+    </div>
+  </div>
+
+  <div style="background:var(--off-white);padding-bottom:48px;">
+    <div class="container">
+      <div class="news-grid">
+
+        <article class="news-card">
+          <div class="news-card-image"><img src="assets/eth1.jpg" alt="زيارة الوفد الإثيوبي لجوبا" style="object-fit:contain;background:#f5f5f0;" /></div>
+          <div class="news-card-body">
+            <span class="news-tag">مهمة دبلوماسية</span>
+            <h3>الرئيس التنفيذي للمؤسسة الفيدرالية الإثيوبية للإسكان يزور جوبا لاستكشاف فرص التنمية العمرانية والإسكان</h3>
+            <p>التقى الدكتور رشاد كمال بالمبعوثة الرئاسية السيدة أدوت كير لبحث مبادرات الإسكان الميسور والبنية التحتية والتعاون الثنائي بين جنوب السودان وإثيوبيا.</p>
+            <div class="news-meta"><span>12 يونيو 2026</span><a href="ar-ethiopia-visit.html" class="news-card-link">اقرأ المزيد ←</a></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image"><img src="assets/fm1.jpg" alt="المبعوثة تلتقي وزير الخارجية" /></div>
+          <div class="news-card-body">
+            <span class="news-tag">بيان رسمي</span>
+            <h3>المبعوثة الرئاسية ووزير الخارجية يبحثان التحديات التي تواجه البعثات الدبلوماسية لجنوب السودان</h3>
+            <p>التقت السيدة أدوت كير بالدكتور السفير جيمس بيتيا مورغان لمراجعة أوضاع السفارات في الخارج ومعالجة التحديات الإدارية والعقارية ورفاهية الموظفين.</p>
+            <div class="news-meta"><span>11 يونيو 2026</span><a href="ar-foreign-minister.html" class="news-card-link">اقرأ المزيد ←</a></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image"><img src="assets/imf1.jpg" alt="اجتماع مع ممثل صندوق النقد الدولي" style="object-position:center 20%;" /></div>
+          <div class="news-card-body">
+            <span class="news-tag">بيان صحفي</span>
+            <h3>المبعوثة الرئاسية تلتقي الممثل المقيم لصندوق النقد الدولي لبحث الإصلاحات الاقتصادية</h3>
+            <p>أجرت السيدة أدوت كير محادثات مع السيد أرسين كاهو حول استقرار الاقتصاد والإدارة المالية والتزامات جنوب السودان المالية تجاه شركاء التنمية.</p>
+            <div class="news-meta"><span>11 يونيو 2026</span><a href="ar-imf-meeting.html" class="news-card-link">اقرأ المزيد ←</a></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image"><img src="assets/em1.jpg" alt="اجتماع مع قيادة وزارة الطاقة" style="object-fit:contain;background:#f5f5f0;" /></div>
+          <div class="news-card-body">
+            <span class="news-tag">بيان صحفي</span>
+            <h3>المبعوثة الرئاسية تلتقي قيادة وزارة الطاقة لمراجعة مشاريع الطاقة الاستراتيجية</h3>
+            <p>استعرضت السيدة أدوت كير والوزير أغوك ماكور التقدم المحرز في مشروع الربط الكهربائي البالغ 400 كيلو فولت ومشروع ASSIST الممول من البنك الدولي ومقترح سد فولا.</p>
+            <div class="news-meta"><span>11 يونيو 2026</span><a href="ar-energy-ministry.html" class="news-card-link">اقرأ المزيد ←</a></div>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-card-image"><img src="assets/ssnbs1.jpg" alt="اجتماع مع مدير هيئة المعايير" /></div>
+          <div class="news-card-body">
+            <span class="news-tag">بيان رسمي</span>
+            <h3>المبعوثة الرئاسية تستقبل المدير التنفيذي للهيئة الوطنية لمعايير جنوب السودان</h3>
+            <p>أدى السيد أويلانغ دومينيك زيارة مجاملة للسيدة أدوت كير لمناقشة التقدم والتحديات وأولويات الهيئة الوطنية لمعايير جنوب السودان.</p>
+            <div class="news-meta"><span>9 يونيو 2026</span><a href="ar-ssnbs-meeting.html" class="news-card-link">اقرأ المزيد ←</a></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <div style="width:44px;height:44px;flex-shrink:0;"><img src="assets/seal.png" alt="شعار جنوب السودان" style="width:100%;height:100%;object-fit:contain;" /></div>
+            <div><span style="font-size:0.9rem;font-weight:bold;color:var(--white);display:block;">مكتب المبعوث الرئاسي الأول</span><span style="font-size:0.7rem;color:var(--gold-light);">جمهورية جنوب السودان</span></div>
+          </div>
+          <p class="footer-desc">المكتب الدبلوماسي الرسمي العامل تحت سلطة رئيس الجمهورية.</p>
+        </div>
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="ar.html">الرئيسية</a></li>
+            <li><a href="ar-news.html">الأخبار</a></li>
+            <li><a href="programs.html">البرامج</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>روابط مفيدة</h4>
+          <ul>
+            <li><a href="index.html" lang="en">English</a></li>
+            <li><a href="https://www.facebook.com/presenvyss" target="_blank" rel="noopener">فيسبوك</a></li>
+            <li><a href="https://x.com/Kiir_Adut" target="_blank" rel="noopener">X / تويتر</a></li>
+            <li><a href="accessibility.html">إمكانية الوصول</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 مكتب المبعوث الرئاسي الأول. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
